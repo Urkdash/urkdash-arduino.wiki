@@ -1,0 +1,1 @@
+The purpose of this page is for collecting relevant Documentation for this project which can be easily edited. For example Frequently Asked Questions (FAQ)
