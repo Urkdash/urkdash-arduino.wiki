@@ -10,6 +10,29 @@ for example:
 dash.setup_credentials(12345, bEEXLfUvpX);
 ```
 ***
+## dash.clear();
+
+**Info**: This function causes the serial monitor to be cleaned. 
+
+***
+## dash.setup_ntp();
+
+**Info**: This function is for setting the hourly usage. 
+
+***
+## dash.check_mqtt_connection();
+
+**Info**: This function is for check constantly the mqtt protocol connection.
+
+**NOTE**: It is important that it is in the **void loop**.
+***
+## dash.send_data_to_broker();
+
+**Info**: This is a inner function of the library, is for send the data to the broker.
+
+**NOTE**: It is important that it is in the **void loop**.
+
+***
 ## dash.send_data(position, save, value)
 
 **Info**: This function allows data to be sent to the platform. 
@@ -41,7 +64,7 @@ dash.map_data(2, true, String(latitude, 7), String(longitude, 7));
 ***
 ## dash.receive_data(position)
 
-**Info**: This function is to make control, to receive data from the dashboard. 
+**Info**: This function is to receive data from the dashboard (with this you can make control: turn on a LED, motor, etc)
 
 * Use the **position (int)** parameter to specify the widget position
 
